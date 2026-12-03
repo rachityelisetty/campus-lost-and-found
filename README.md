@@ -4,6 +4,8 @@
 
 Students report lost and found items, search them, get automatic match suggestions, and claim found items by giving proof of ownership. Administrators (the campus security office) verify claims, mark items as returned and export reports.
 
+**Try it in your browser (works on phones too):** https://rachityelisetty.github.io/campus-lost-and-found/web/
+
 ![Student dashboard](docs/screenshots/04_student_browse.png)
 
 ## Features
