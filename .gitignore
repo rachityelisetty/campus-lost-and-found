@@ -1,0 +1,7 @@
+out/
+data/
+reports/
+*.class
+.DS_Store
+.idea/
+*.iml
